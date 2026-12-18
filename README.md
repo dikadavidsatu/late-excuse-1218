@@ -2,9 +2,10 @@
 
 ![make.fun competition](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61.svg)
 ![make.fun rank](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61/dikadavidsatu/late-excuse-1218/rank.svg)
+![make.fun reward](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61/dikadavidsatu/late-excuse-1218/reward.svg)
 
 A single-text entry for the competition
-`u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61`.
+[`u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61` on make.fun](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61).
 
 ## What it does
 
