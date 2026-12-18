@@ -1,0 +1,34 @@
+#!/usr/bin/env python3
+"""Write the entry text to /output/entry.txt.
+
+The entry is a polished App Store-style description for a fictional
+late-excuse app, embedding a specific funny excuse as its example.
+Standard library only; deterministic output.
+"""
+
+import os
+import stat
+
+ENTRY_TEXT = (
+    "ExcuseMe! turns panic into a polished alibi in one tap: pick your "
+    "boss type \u2014 stern, chill, or detail-obsessed \u2014 choose traffic, "
+    "weather, or tech trouble, and get a believable excuse timed to your "
+    "commute, ready to copy into Slack or text. Its believability meter "
+    "scores every line and flags repeats, like today's favorite: 'My "
+    "alarm clock filed for unemployment and took my motivation as "
+    "severance.' Download ExcuseMe! and be charmingly late, not just late."
+)
+
+OUTPUT_DIR = "/output"
+OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
+
+
+def main() -> None:
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(ENTRY_TEXT + "\n")
+    os.chmod(OUTPUT_PATH, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
+
+
+if __name__ == "__main__":
+    main()
