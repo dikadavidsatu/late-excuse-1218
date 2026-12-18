@@ -23,11 +23,20 @@ OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 
 
+def write_entry(text: str, output_path: str) -> None:
+    """Write *text* plus a trailing newline to *output_path* as UTF-8.
+
+    Creates the parent directory if needed and sets the file mode to
+    0644 so the entry is readable regardless of the process umask.
+    """
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text + "\n")
+    os.chmod(output_path, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
+
+
 def main() -> None:
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(ENTRY_TEXT + "\n")
-    os.chmod(OUTPUT_PATH, stat.S_IRUSR | stat.S_IWUSR | stat.S_IRGRP | stat.S_IROTH)
+    write_entry(ENTRY_TEXT, OUTPUT_PATH)
 
 
 if __name__ == "__main__":

@@ -1,5 +1,8 @@
 # ExcuseMe! — One Line: The Funniest Excuse for Being Late to Work
 
+![make.fun competition](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61.svg)
+![make.fun rank](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61/dikadavidsatu/late-excuse-1218/rank.svg)
+
 A single-text entry for the competition
 `u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61`.
 
